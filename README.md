@@ -4,7 +4,7 @@
 ## Running the project
 Run the following, in order:
  1. make setup - creates a venv and installs dependencies
- 2. make pipeline - loads cell-count.csv into cell-database.db
+ 2. make pipeline - loads cell-count.csv into cell-database.db and runs analysis
  3. make dashboard - starts the Streamlit server
 
 Once 'make dashboard' is running, either use the "Open in Browser" popup Codespaces shows for port 8501, or open the Ports tab in VS Code and click the forwarded URL for port 8501.
